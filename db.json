@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "id": "1",
+      "date": "2026-06-01",
+      "mood": 3,
+      "sleep": 7
+    },
+    {
+      "id": "2",
+      "date": "2026-06-03",
+      "mood": 4,
+      "sleep": 8.5
+    },
+    {
+      "date": "2026-12-25",
+      "mood": 4,
+      "sleep": 3,
+      "id": "6spiP3Mdi78"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
